@@ -8,7 +8,7 @@
 Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
 
 Measuring learning impact is about more than numbers—it’s about understanding how programs reach, include, and support diverse learners.  
-This tutorial introduces how to design **impact analytics dashboards** using **Power BI**, **Fabric Analytics**, and **Excel Copilot**. You’ll learn to visualize reach, inclusion, and engagement data through accessible visual storytelling and transparent metrics.  
+This tutorial introduces how to design **impact analytics dashboards** using **Power BI**, **Microsoft Fabric**, and **Excel Copilot**. You’ll learn to visualize reach, inclusion, and engagement data through accessible visual storytelling and transparent metrics.  
 By the end, you’ll have a fully functional, ethical, and reproducible dashboard that communicates learning impact clearly to educators, administrators, and community stakeholders.
 
 ## What You’ll Learn
@@ -18,12 +18,13 @@ By the end, you’ll have a fully functional, ethical, and reproducible dashboar
 - Reflect on equity and data ethics in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 
 ## Tools You’ll Use
-- **Power BI (Education or Free Tier)** – to build interactive, accessible dashboards.  
-- **Microsoft Fabric Analytics Workspace** – to integrate, query, and share data pipelines.  
+- **Power BI** – to build interactive, accessible dashboards.  
+- **Microsoft Fabric** – to integrate, query, and share data pipelines.  
 - **Excel Copilot** – to organize and pre-clean data for analysis and visualization.  
 
 ## Prerequisites
-- A Microsoft account with access to **Power BI** and **Fabric**.  
+- A work or school Microsoft account with access to **Power BI** and **Fabric**. You can use the [60-day free Fabric trial](https://learn.microsoft.com/en-us/fabric/fundamentals/fabric-trial).  
+- **If you don’t see Copilot in Excel:** it depends on your Microsoft 365 license. You can paste your text or table into [Copilot Chat](https://copilot.cloud.microsoft) and use the same prompts.  
 - Basic familiarity with Excel data management.  
 - A sample dataset representing learners, sessions, or outcomes (e.g., participant demographics, completion rates).  
 
@@ -36,12 +37,12 @@ By the end, you’ll have a fully functional, ethical, and reproducible dashboar
 **Validate:** Each column is labeled clearly (e.g., `Region`, `AgeGroup`, `CompletionRate`) and contains clean, non-empty values.
 
 ### Step 2 – Import Data into Fabric  
-**What:** Upload the cleaned Excel file to **Fabric Data Warehouse**.  
+**What:** Save the cleaned Excel file as a CSV. In Fabric, create a **Lakehouse** and upload the CSV to its **Files** folder. Open the menu next to the file and choose **Load to Tables**.  
 **Why:** Centralizing data in Fabric ensures reproducibility and shared access across teams.  
 **Validate:** The dataset appears under *Tables* with correct field types.
 
 ### Step 3 – Connect Power BI to Fabric  
-**What:** In Power BI, select **Get Data → Fabric Data Warehouse** and connect to your dataset.  
+**What:** In Power BI, select **Get Data**, search for **Lakehouse**, and connect to your table.  
 **Why:** This integrates your data pipeline for dynamic updates and centralized control.  
 **Validate:** The dataset loads successfully with all fields visible in the *Fields* pane.
 
