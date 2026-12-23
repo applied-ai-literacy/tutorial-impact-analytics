@@ -5,6 +5,8 @@
 
 *Accessibility verified: screen-reader friendly, plain-language compliant*
 
+Built as part of the [Applied AI Innovation and Research Enablement (AIRE) program](https://github.com/aire-program).
+
 Measuring learning impact is about more than numbers—it’s about understanding how programs reach, include, and support diverse learners.  
 This tutorial introduces how to design **impact analytics dashboards** using **Power BI**, **Fabric Analytics**, and **Excel Copilot**. You’ll learn to visualize reach, inclusion, and engagement data through accessible visual storytelling and transparent metrics.  
 By the end, you’ll have a fully functional, ethical, and reproducible dashboard that communicates learning impact clearly to educators, administrators, and community stakeholders.
@@ -94,5 +96,4 @@ By the end, you’ll have a fully functional, ethical, and reproducible dashboar
 - [ ] Accessibility and inclusion metrics applied.  
 - [ ] Reflection documented in `/deliverables/REFLECTION.md`.  
 
-© 2025 Ethan Watrall. Licensed under the MIT License.  
-Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
+© 2025 Ethan Watrall. Licensed under the MIT License.
