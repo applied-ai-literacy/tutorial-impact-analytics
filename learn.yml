@@ -1,0 +1,20 @@
+# How this appears on Learn, the Wunderkammer Labs learning library. Change it here, not in Learn.
+title: Impact Analytics Dashboards
+description: Show who a program reaches and how well it includes them. You prepare participation data, build
+  an accessible dashboard, and share the results with educators and community partners.
+topics:
+  - data-workflows
+tools:
+  - Power BI
+  - Microsoft Fabric
+  - Excel
+difficulty: Advanced
+duration: About 2 hours
+needs: A Microsoft account with access to Power BI and Fabric, and a dataset about learners, sessions or outcomes.
+license:
+  name: MIT
+  path: LICENSE
+attachments:
+  - path: deliverables/REFLECTION.md
+    page: README.md
+    label: Reflection template
