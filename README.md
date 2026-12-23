@@ -13,7 +13,7 @@ By the end, you’ll have a fully functional, ethical, and reproducible dashboar
 - Collect, prepare, and visualize learning analytics data in **Power BI** and **Fabric**.  
 - Apply inclusive visualization practices that reflect diversity and accessibility.  
 - Communicate impact and transparency through data storytelling.  
-- Reflect on equity and data ethics in `/deliverables/REFLECTION.md`.  
+- Reflect on equity and data ethics in [`/deliverables/REFLECTION.md`](deliverables/REFLECTION.md).  
 
 ## Tools You’ll Use
 - **Power BI (Education or Free Tier)** – to build interactive, accessible dashboards.  
@@ -89,10 +89,10 @@ By the end, you’ll have a fully functional, ethical, and reproducible dashboar
 - **Inclusion ratio errors?** Check formula logic and confirm consistent categorical values.  
 
 ## Deliverable Checklist
-- [x] Dataset prepared and uploaded to Fabric.  
-- [x] Dashboard created in Power BI.  
-- [x] Accessibility and inclusion metrics applied.  
-- [x] Reflection documented in `/deliverables/REFLECTION.md`.  
+- [ ] Dataset prepared and uploaded to Fabric.  
+- [ ] Dashboard created in Power BI.  
+- [ ] Accessibility and inclusion metrics applied.  
+- [ ] Reflection documented in `/deliverables/REFLECTION.md`.  
 
 © 2025 Ethan Watrall. Licensed under the MIT License.  
 Part of the *Applied AI Literacy in the Humanities & Social Sciences — Institutional Pilot* series.
